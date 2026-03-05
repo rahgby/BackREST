@@ -1,0 +1,50 @@
+## Archivos de .NET
+**/[Bb]in/
+**/[Oo]bj/
+*.dll
+*.pdb
+*.exe
+*.cache
+*.json
+*.suo
+*.user
+*.vs/
+*.swp
+*.log
+appsettings.Development.json
+
+## Archivos de usuario/IDE
+*.csproj.user
+=======
+# Archivos de compilación
+**/bin/
+**/obj/
+
+# DLLs y ejecutables
+*.dll
+*.exe
+*.pdb
+
+# Archivos temporales
+*.cache
+*.sourcelink.json
+*.GeneratedMSBuildEditorConfig.editorconfig
+*.csproj.FileListAbsolute.txt
+
+# Static web assets
+**/staticwebassets/
+
+# Razor cache
+**/rjsm*.json
+**/rpswa*.json
+
+# Archivos NuGet
+*.nuget.*
+project.assets.json
+project.nuget.cache
+
+# Configuración de IDEs
+.vscode/
+*.user
+*.suo
+.vs/

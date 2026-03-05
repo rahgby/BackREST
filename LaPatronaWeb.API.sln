@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LaPatronaWeb.DTO", "LaPatronaWeb.DTO\LaPatronaWeb.DTO.csproj", "{8358A8D3-6903-4E80-8F1D-01E7B3647740}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LaPatronaWeb.Aplication", "LaPatronaWeb.Aplication\LaPatronaWeb.Aplication.csproj", "{67299E25-6B10-47C2-A00A-DAC1DC67810B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LaPatrona.API", "LaPatrona.API\LaPatrona.API.csproj", "{A581F560-4466-4F52-982E-157B8E91B672}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8358A8D3-6903-4E80-8F1D-01E7B3647740}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8358A8D3-6903-4E80-8F1D-01E7B3647740}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8358A8D3-6903-4E80-8F1D-01E7B3647740}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8358A8D3-6903-4E80-8F1D-01E7B3647740}.Release|Any CPU.Build.0 = Release|Any CPU
+		{67299E25-6B10-47C2-A00A-DAC1DC67810B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67299E25-6B10-47C2-A00A-DAC1DC67810B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67299E25-6B10-47C2-A00A-DAC1DC67810B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67299E25-6B10-47C2-A00A-DAC1DC67810B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A581F560-4466-4F52-982E-157B8E91B672}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A581F560-4466-4F52-982E-157B8E91B672}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A581F560-4466-4F52-982E-157B8E91B672}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A581F560-4466-4F52-982E-157B8E91B672}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BCE4EE5B-EF01-4F65-B3B3-2961E4A44E1B}
+	EndGlobalSection
+EndGlobal
